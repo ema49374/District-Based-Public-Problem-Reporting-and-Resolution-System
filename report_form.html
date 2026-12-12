@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Report a Problem</title>
+    {% load static %}
+<link rel="stylesheet" href="{% static 'style.css' %}">
+</head>
+<body>
+
+    <h1>Report a Public Problem</h1>
+
+    <form method="POST">
+        {% csrf_token %}
+
+        <label>Title:</label>
+        <input type="text" name="title" required>
+        <br><br>
+
+        <label>District:</label>
+        <input type="text" name="district" required>
+        <br><br>
+
+        <label>Upazila:</label>
+        <input type="text" name="upazila" required>
+        <br><br>
+
+        <label>Category:</label>
+        <input type="text" name="category" required>
+        <br><br>
+
+        <label>Description:</label>
+        <textarea name="description" required></textarea>
+        <br><br>
+
+        <button type="submit">Submit Report</button>
+    </form>
+
+    <a href="/">Back to Home</a>
+
+</body>
+</html>
